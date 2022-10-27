@@ -4,9 +4,9 @@ You might have heard IoT somewhere ... in Seminar, Webinar, Podcast, YouTube or 
 
 There are 4 key components in IoT:
 1. **`Things`**: The devices, consists of microcontroller (including power supply, GPIO, etc such as ESP32), sensors (such as Temperature Sensor), actuators (LED & Buzzer) and Internet connectivity. [Hibiscus Sense](https://myduino.com/product/myd-036/) is an example of prototype IoT devices. [UnarvuTemp](https://unarvuiot.com/unarvutemp.html) is an example of end-product IoT devices.
-2. **`Middleware`**: The cloud/server, which handle the inbound/outbound of data transmission and communication over the Internet, including data storage, data transfer, data analytics, etc, such as [Favoriot](https://platform.favoriot.com/v2/signup/FAVO7245IFBK), [Blynk](https://blynk.io/), [Thingspeak](https://thingspeak.com/), [ParticleIO](https://www.particle.io/) and more.
-3. **`App`**: The software interface, visualize the data from the IoT devices in form of human readable format, alert, notification and analytics interfaces. We can find the app in from of mobile app, desktop app or web app.
-4. **`Internet`**. The Internet technology, such as Cellular (GSM/GPRS, 3G, 4G, 5G), Ethernet, Satellite and WiFi.
+2. **`Middleware`**: The cloud/server, which handle the inbound/outbound of data transmission and communication over the Internet, including data ingestion, data storage, data management, data analytics, etc. These are available IoT platform such as [Favoriot](https://platform.favoriot.com/v2/signup/FAVO7245IFBK), [Blynk](https://blynk.io/), [Thingspeak](https://thingspeak.com/), [Ubidots](https://ubidots.com/), [Thingsboard](https://thingsboard.io/), [ParticleIO](https://www.particle.io/) and more.
+3. **`App`**: The software interface, visualising or the story teller of the data from the IoT devices in form of human readable format such as alert, notification and dashboard and analytics interfaces. We can find the app in from of mobile app, desktop app or web app.
+4. **`Internet`**. The Internet technology, such as Wi-Fi, Ethernet, Cellular (GSM/GPRS, 3G, 4G, 5G) and Satellite.
 
 Any project without one of the components, it is not an IoT project. Therefore, in any IoT project, first thing to do is to choose the right IoT platform for our IoT project.
 
